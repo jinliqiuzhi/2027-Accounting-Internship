@@ -1,8 +1,8 @@
 # 2027 财务实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的财务方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **85** 个，每天自动更新。
+最近 30 天企业官网新发布的财务方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **86** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>85</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_accounting_internship">锦鲤求职 · 财务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>86</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_accounting_internship">锦鲤求职 · 财务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_accounting_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [会计](#会计)（26）
+- [会计](#会计)（27）
 - [财务分析/财务BP](#财务分析财务bp)（13）
 - [审计](#审计)（9）
 - [税务](#税务)（7）
@@ -44,6 +44,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **蔚能** | **[财务实习生](https://jinliqiuzhi.com/jobs/1227050.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1)** | 武汉 | 2026-12-26 | — |
 | **百融智能** | **[财务实习生](https://jinliqiuzhi.com/jobs/1226647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1)** | — | 2026-12-25 | — |
 | **特斯拉** | **[财务实习生，北京](https://jinliqiuzhi.com/jobs/1226182.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1)** | 北京 | 2026-12-25 | — |
 | **海信** | **[财务管理（实习生）(J47094)](https://jinliqiuzhi.com/jobs/1223560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1)** | 青岛 | 2026-12-24 | — |
