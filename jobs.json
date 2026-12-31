@@ -1,7 +1,218 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232382,
+      "title": "财务审计寒假实习生（非校招岗位）",
+      "company": "天健会计师事务所",
+      "brand": "天健会计师事务所",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/4eb69342816ea05efb4046574a7590adf99fe436f6fb149640ffe828e00168fb.png",
+      "company_tags": [],
+      "url": "https://zhaopin.pccpa.cn/hr/recruit/internship/detail?jobId=20261228-092547928-45976221-56143188-53581746",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "审计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": "面向大三、大四或研一、研二的在校大学生，要求高考录取第一批次专业、学业成绩优秀，英语四级通过或口语优秀者优先考虑；",
+      "major_requirement": "会计学、财务管理、审计学、国际会计、信息系统审计等相关专业，辅修财会专业或有财务等相关专业基础的其他经济类专业或理工科专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel、Word等Office办公软件"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-30T20:59:05.270615",
+      "last_seen_at": "2026-12-30T21:01:45.688363"
+    },
+    {
+      "id": 1232786,
+      "title": "财务转型与数字化实习生",
+      "company": "Amer Sports（亚玛芬体育）",
+      "brand": "Amer Sports",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DfOij1BkyJJ4g36iN2E3qoe.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/amersports/149369#/job/ed84ac3f-eb6f-4fe1-8108-9acc95c0732f",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务分析/财务BP",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "金融学类",
+        "信息管理与信息系统",
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "本科或研究生在读",
+      "major_requirement": "本科或研究生在读，财务、会计、金融、信息管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "数据处理能力",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-12-30T08:07:20",
+      "first_seen_at": "2026-12-30T21:22:31.452805",
+      "last_seen_at": "2026-12-30T21:23:53.717028"
+    },
+    {
+      "id": 1231938,
+      "title": "企业所得税实习生",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/pwc/140014#/job/83de6e21-2e49-4351-975e-91b3437a3c61",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "税务",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "会计学"
+      ],
+      "graduation_requirement": "本科或研究生在读",
+      "major_requirement": "本科或研究生在读，会计、财务或相关专业，具有财务或会计相关实习经历者或考过CPA/TA相关科目者优先考虑；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "有效的中文和英语读写能力",
+        "Excel、Word等Office 软件"
+      ],
+      "posted_at": "2026-12-30T03:19:41",
+      "first_seen_at": "2026-12-30T20:03:50.226932",
+      "last_seen_at": "2026-12-30T20:05:18.728573"
+    },
+    {
+      "id": 1231329,
+      "title": "财务实习生",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7724932003745401141/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务分析/财务BP",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "财务专业基础",
+        "办公软件如Excel",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-12-29T19:22:58.716000",
+      "first_seen_at": "2026-12-30T19:16:41.243905",
+      "last_seen_at": "2026-12-30T19:21:30.480101"
+    },
     {
       "id": 1230809,
       "title": "实习生 - 财务部",
@@ -49,7 +260,7 @@
       "skills": [],
       "posted_at": "2026-12-29T08:01:25",
       "first_seen_at": "2026-12-29T21:38:37.370031",
-      "last_seen_at": "2026-12-29T21:40:02.769342"
+      "last_seen_at": "2026-12-30T21:25:01.988657"
     },
     {
       "id": 1230820,
@@ -106,7 +317,7 @@
       ],
       "posted_at": "2026-12-29T07:56:28",
       "first_seen_at": "2026-12-29T21:43:28.318877",
-      "last_seen_at": "2026-12-29T21:44:17.168826"
+      "last_seen_at": "2026-12-30T21:29:57.729398"
     },
     {
       "id": 1229779,
@@ -168,54 +379,7 @@
       ],
       "posted_at": "2026-12-28T21:28:18.752000",
       "first_seen_at": "2026-12-29T19:30:54.362034",
-      "last_seen_at": "2026-12-29T19:36:22.358944"
-    },
-    {
-      "id": 1230379,
-      "title": "财务实习生岗",
-      "company": "供销粮油南京有限公司",
-      "brand": "供销粮油南京",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wdm6ktjkgt3QdcK51YBQJL.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=233565543934724828",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 100,
-      "skills": [],
-      "posted_at": "2026-12-28T16:00:00",
-      "first_seen_at": "2026-12-29T20:45:08.029599",
-      "last_seen_at": "2026-12-29T20:48:06.250417"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1229771,
@@ -276,7 +440,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:32:54.832443",
-      "last_seen_at": "2026-12-29T19:34:19.170426"
+      "last_seen_at": "2026-12-30T19:17:07.000655"
     },
     {
       "id": 1229437,
@@ -337,7 +501,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:17:04.817399",
-      "last_seen_at": "2026-12-29T19:59:32.901099"
+      "last_seen_at": "2026-12-30T19:23:06.065918"
     },
     {
       "id": 1228730,
@@ -393,7 +557,7 @@
       ],
       "posted_at": "2026-12-28T03:36:59",
       "first_seen_at": "2026-12-28T21:04:22.741356",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1227844,
@@ -452,61 +616,7 @@
       ],
       "posted_at": "2026-12-28T02:45:06",
       "first_seen_at": "2026-12-28T19:47:34.583260",
-      "last_seen_at": "2026-12-29T19:47:41.918909"
-    },
-    {
-      "id": 1227883,
-      "title": "橙翼共享服务-差旅报销运营实习生-西安",
-      "company": "阿里巴巴",
-      "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100068280006",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "结算会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "会计学",
-        "审计学"
-      ],
-      "graduation_requirement": "本科及以上学历在读，财务、会计、审计等相关专业；",
-      "major_requirement": "财务、会计、审计等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-27T21:36:52",
-      "first_seen_at": "2026-12-28T19:51:00.345905",
-      "last_seen_at": "2026-12-29T20:06:58.687515"
+      "last_seen_at": "2026-12-30T19:50:23.332836"
     },
     {
       "id": 1227913,
@@ -569,7 +679,7 @@
       ],
       "posted_at": "2026-12-27T18:56:39",
       "first_seen_at": "2026-12-28T19:52:59.691295",
-      "last_seen_at": "2026-12-29T20:06:59.286453"
+      "last_seen_at": "2026-12-30T20:02:24.248615"
     },
     {
       "id": 1227376,
@@ -623,7 +733,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T19:11:31.881642",
-      "last_seen_at": "2026-12-29T19:07:40.618034"
+      "last_seen_at": "2026-12-30T19:10:04.339557"
     },
     {
       "id": 1227340,
@@ -677,7 +787,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T19:09:05.005356",
-      "last_seen_at": "2026-12-29T19:07:07.252907"
+      "last_seen_at": "2026-12-30T19:07:08.681161"
     },
     {
       "id": 1227050,
@@ -733,7 +843,7 @@
       ],
       "posted_at": "2026-12-26T14:41:30",
       "first_seen_at": "2026-12-26T22:05:16.354551",
-      "last_seen_at": "2026-12-29T22:14:45.377286"
+      "last_seen_at": "2026-12-30T22:06:53.129069"
     },
     {
       "id": 1226647,
@@ -778,7 +888,7 @@
       "skills": [],
       "posted_at": "2026-12-25T08:10:42",
       "first_seen_at": "2026-12-25T21:17:22.215050",
-      "last_seen_at": "2026-12-29T21:22:39.207890"
+      "last_seen_at": "2026-12-30T21:18:41.233463"
     },
     {
       "id": 1226182,
@@ -833,7 +943,7 @@
       ],
       "posted_at": "2026-12-25T01:31:24",
       "first_seen_at": "2026-12-25T20:40:23.005233",
-      "last_seen_at": "2026-12-29T20:37:22.747312"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     },
     {
       "id": 1225657,
@@ -896,7 +1006,7 @@
       ],
       "posted_at": "2026-12-24T22:16:22.249000",
       "first_seen_at": "2026-12-25T19:21:31.273861",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1226287,
@@ -945,7 +1055,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:47:23.889033",
-      "last_seen_at": "2026-12-29T20:56:23.441785"
+      "last_seen_at": "2026-12-30T20:58:25.024373"
     },
     {
       "id": 1223560,
@@ -1000,7 +1110,7 @@
       ],
       "posted_at": "2026-12-24T10:26:29",
       "first_seen_at": "2026-12-24T19:03:50.675777",
-      "last_seen_at": "2026-12-29T19:07:00.455838"
+      "last_seen_at": "2026-12-30T19:03:07.833902"
     },
     {
       "id": 1224868,
@@ -1055,7 +1165,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1224390,
@@ -1110,7 +1220,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:26:22.713689",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1222440,
@@ -1159,7 +1269,7 @@
       "skills": [],
       "posted_at": "2026-12-23T02:21:13",
       "first_seen_at": "2026-12-23T20:08:37.085443",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1222431,
@@ -1216,7 +1326,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:03:01.217874",
-      "last_seen_at": "2026-12-29T20:11:01.192139"
+      "last_seen_at": "2026-12-30T20:26:50.103209"
     },
     {
       "id": 1221178,
@@ -1272,7 +1382,7 @@
       ],
       "posted_at": "2026-12-22T03:41:34",
       "first_seen_at": "2026-12-22T21:07:47.611703",
-      "last_seen_at": "2026-12-29T21:19:15.116592"
+      "last_seen_at": "2026-12-30T21:15:15.496631"
     },
     {
       "id": 1218337,
@@ -1381,7 +1491,7 @@
       ],
       "posted_at": "2026-12-21T08:34:14",
       "first_seen_at": "2026-12-21T20:09:21.088564",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1218073,
@@ -1438,7 +1548,7 @@
       ],
       "posted_at": "2026-12-21T07:56:00",
       "first_seen_at": "2026-12-21T19:49:03.523658",
-      "last_seen_at": "2026-12-29T19:56:34.052343"
+      "last_seen_at": "2026-12-30T19:57:02.591058"
     },
     {
       "id": 1217996,
@@ -1487,7 +1597,7 @@
       ],
       "posted_at": "2026-12-21T07:50:31",
       "first_seen_at": "2026-12-21T19:43:09.112781",
-      "last_seen_at": "2026-12-29T19:44:53.075131"
+      "last_seen_at": "2026-12-30T19:46:50.328106"
     },
     {
       "id": 1218304,
@@ -1543,7 +1653,7 @@
       ],
       "posted_at": "2026-12-21T07:47:12",
       "first_seen_at": "2026-12-21T20:09:21.088564",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1217235,
@@ -1593,7 +1703,7 @@
       ],
       "posted_at": "2026-12-21T06:18:15",
       "first_seen_at": "2026-12-21T19:01:15.396401",
-      "last_seen_at": "2026-12-29T19:01:26.352578"
+      "last_seen_at": "2026-12-30T19:01:41.921790"
     },
     {
       "id": 1217236,
@@ -1647,7 +1757,7 @@
       ],
       "posted_at": "2026-12-21T06:15:47",
       "first_seen_at": "2026-12-21T19:01:15.396401",
-      "last_seen_at": "2026-12-29T19:01:26.352578"
+      "last_seen_at": "2026-12-30T19:01:41.921790"
     },
     {
       "id": 1217683,
@@ -1703,7 +1813,7 @@
       ],
       "posted_at": "2026-12-20T22:03:19.458000",
       "first_seen_at": "2026-12-21T19:21:31.653742",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1218001,
@@ -1759,7 +1869,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:19:11.586125",
-      "last_seen_at": "2026-12-29T19:49:09.722599"
+      "last_seen_at": "2026-12-30T19:37:02.265102"
     },
     {
       "id": 1217621,
@@ -1814,7 +1924,7 @@
       ],
       "posted_at": "2026-12-18T11:35:42",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1217341,
@@ -1869,7 +1979,7 @@
       ],
       "posted_at": "2026-12-18T11:35:42",
       "first_seen_at": "2026-12-21T19:07:04.890131",
-      "last_seen_at": "2026-12-29T19:07:08.846033"
+      "last_seen_at": "2026-12-30T19:07:23.657181"
     },
     {
       "id": 1218938,
@@ -1917,7 +2027,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218779,
@@ -1972,7 +2082,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-21T20:51:04.877156",
-      "last_seen_at": "2026-12-29T21:04:41.169082"
+      "last_seen_at": "2026-12-30T20:13:18.264416"
     },
     {
       "id": 1216437,
@@ -2024,7 +2134,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T21:08:22.181095",
-      "last_seen_at": "2026-12-29T21:16:22.734725"
+      "last_seen_at": "2026-12-30T20:53:03.607514"
     },
     {
       "id": 1215534,
@@ -2075,7 +2185,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:27:03.353827",
-      "last_seen_at": "2026-12-29T19:33:06.582226"
+      "last_seen_at": "2026-12-30T19:29:43.910189"
     },
     {
       "id": 1213428,
@@ -2116,61 +2226,7 @@
       "skills": [],
       "posted_at": "2026-12-16T23:49:58",
       "first_seen_at": "2026-12-17T19:15:14.732991",
-      "last_seen_at": "2026-12-29T19:23:56.525756"
-    },
-    {
-      "id": 1213751,
-      "title": "橙翼共享服务-差旅报销运营岗-西安",
-      "company": "阿里巴巴",
-      "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100065340001",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "会计学",
-        "审计学"
-      ],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "本科及以上学历在读，财务、会计、审计等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T19:00:57",
-      "first_seen_at": "2026-12-17T19:24:20.391807",
-      "last_seen_at": "2026-12-29T20:06:58.687515"
+      "last_seen_at": "2026-12-30T19:24:46.207143"
     },
     {
       "id": 1213543,
@@ -2226,7 +2282,7 @@
       ],
       "posted_at": "2026-12-16T18:18:41.468000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1213561,
@@ -2280,7 +2336,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1212382,
@@ -2344,62 +2400,7 @@
       ],
       "posted_at": "2026-12-16T11:34:24",
       "first_seen_at": "2026-12-16T20:45:10.361618",
-      "last_seen_at": "2026-12-29T20:50:46.446743"
-    },
-    {
-      "id": 1212097,
-      "title": "税务实习生",
-      "company": "法雷奥企业管理（上海）有限公司",
-      "brand": "法雷奥企业管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7015",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "税务",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "税收学"
-      ],
-      "graduation_requirement": "大三、研一研二在读",
-      "major_requirement": "大三、研一研二在读，税务、税收学等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语四级及以上",
-        "Excel",
-        "vlookup等基础公式"
-      ],
-      "posted_at": "2026-12-16T07:43:00",
-      "first_seen_at": "2026-12-16T20:28:52.577256",
-      "last_seen_at": "2026-12-29T20:49:13.125485"
+      "last_seen_at": "2026-12-30T20:45:14.793799"
     },
     {
       "id": 1211132,
@@ -2456,7 +2457,7 @@
       ],
       "posted_at": "2026-12-16T06:40:39",
       "first_seen_at": "2026-12-16T19:05:02.963838",
-      "last_seen_at": "2026-12-29T19:09:03.674086"
+      "last_seen_at": "2026-12-30T19:05:08.951840"
     },
     {
       "id": 1211854,
@@ -2511,7 +2512,7 @@
       ],
       "posted_at": "2026-12-16T06:26:54",
       "first_seen_at": "2026-12-16T20:01:12.194725",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
+      "last_seen_at": "2026-12-30T20:00:37.580104"
     },
     {
       "id": 1211121,
@@ -2566,7 +2567,7 @@
       ],
       "posted_at": "2026-12-16T02:52:00",
       "first_seen_at": "2026-12-16T19:04:20.451730",
-      "last_seen_at": "2026-12-29T19:55:40.784037"
+      "last_seen_at": "2026-12-30T19:38:23.449595"
     },
     {
       "id": 1211158,
@@ -2625,7 +2626,7 @@
       ],
       "posted_at": "2026-12-16T00:31:21.337000",
       "first_seen_at": "2026-12-16T19:05:27.691011",
-      "last_seen_at": "2026-12-29T19:07:15.542118"
+      "last_seen_at": "2026-12-30T19:07:21.237902"
     },
     {
       "id": 1211339,
@@ -2679,7 +2680,7 @@
       "skills": [],
       "posted_at": "2026-12-15T21:57:08.085000",
       "first_seen_at": "2026-12-16T19:19:02.343154",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1211340,
@@ -2733,7 +2734,7 @@
       "skills": [],
       "posted_at": "2026-12-15T17:45:24.981000",
       "first_seen_at": "2026-12-16T19:19:02.343154",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1211694,
@@ -2789,7 +2790,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:48:59.578579",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1209724,
@@ -2886,7 +2887,7 @@
       ],
       "posted_at": "2026-12-15T07:38:07",
       "first_seen_at": "2026-12-15T22:32:45.075490",
-      "last_seen_at": "2026-12-29T22:36:22.828279"
+      "last_seen_at": "2026-12-30T22:28:23.417660"
     },
     {
       "id": 1208516,
@@ -2932,7 +2933,7 @@
       "skills": [],
       "posted_at": "2026-12-15T05:56:33",
       "first_seen_at": "2026-12-15T19:01:23.976332",
-      "last_seen_at": "2026-12-29T19:01:26.352578"
+      "last_seen_at": "2026-12-30T19:01:41.921790"
     },
     {
       "id": 1210855,
@@ -2994,62 +2995,7 @@
       ],
       "posted_at": "2026-12-15T03:14:49",
       "first_seen_at": "2026-12-15T22:12:33.403142",
-      "last_seen_at": "2026-12-29T22:22:40.783052"
-    },
-    {
-      "id": 1209188,
-      "title": "橙翼共享服务-国内进项发票运营-校验实习生",
-      "company": "阿里巴巴",
-      "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100064440003",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "结算会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算能力",
-        "分析能力",
-        "office等办公软件"
-      ],
-      "posted_at": "2026-12-15T00:35:38",
-      "first_seen_at": "2026-12-15T19:24:23.149628",
-      "last_seen_at": "2026-12-29T20:06:58.687515"
+      "last_seen_at": "2026-12-30T22:16:28.409175"
     },
     {
       "id": 1210197,
@@ -3107,7 +3053,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-29T21:04:41.169082"
+      "last_seen_at": "2026-12-30T20:13:18.264416"
     },
     {
       "id": 1208029,
@@ -3164,7 +3110,7 @@
       ],
       "posted_at": "2026-12-14T10:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1207200,
@@ -3216,7 +3162,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:14:56",
       "first_seen_at": "2026-12-14T20:05:18.623801",
-      "last_seen_at": "2026-12-29T20:15:30.239180"
+      "last_seen_at": "2026-12-30T20:04:48.867680"
     },
     {
       "id": 1207239,
@@ -3323,7 +3269,7 @@
       ],
       "posted_at": "2026-12-13T23:30:00",
       "first_seen_at": "2026-12-14T21:24:20.055518",
-      "last_seen_at": "2026-12-29T19:30:52.284969"
+      "last_seen_at": "2026-12-30T20:51:04.335690"
     },
     {
       "id": 1207152,
@@ -3382,7 +3328,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:56:51.674477",
-      "last_seen_at": "2026-12-29T19:48:31.571572"
+      "last_seen_at": "2026-12-30T19:59:44.813748"
     },
     {
       "id": 1205861,
@@ -3435,7 +3381,7 @@
       ],
       "posted_at": "2026-12-11T06:15:26",
       "first_seen_at": "2026-12-12T05:49:00.561916",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1202513,
@@ -3491,7 +3437,7 @@
       ],
       "posted_at": "2026-12-09T19:21:58",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1206135,
@@ -3545,7 +3491,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-13T21:07:02.336344",
-      "last_seen_at": "2026-12-29T21:12:24.195377"
+      "last_seen_at": "2026-12-30T20:59:05.270615"
     },
     {
       "id": 1201009,
@@ -3601,7 +3547,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:16:46.840735",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1198177,
@@ -3653,7 +3599,7 @@
       ],
       "posted_at": "2026-12-08T09:50:49",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1200793,
@@ -3703,7 +3649,7 @@
       "skills": [],
       "posted_at": "2026-12-08T09:26:53",
       "first_seen_at": "2026-12-09T21:04:24.267203",
-      "last_seen_at": "2026-12-29T20:19:00.835230"
+      "last_seen_at": "2026-12-30T20:06:23.281997"
     },
     {
       "id": 1197742,
@@ -3756,7 +3702,7 @@
       ],
       "posted_at": "2026-12-08T04:09:08",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-29T19:30:52.284969"
+      "last_seen_at": "2026-12-30T20:51:04.335690"
     },
     {
       "id": 1196419,
@@ -3806,7 +3752,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:54:26",
       "first_seen_at": "2026-12-08T19:04:53.093620",
-      "last_seen_at": "2026-12-29T19:09:03.674086"
+      "last_seen_at": "2026-12-30T19:05:08.951840"
     },
     {
       "id": 1197000,
@@ -3861,7 +3807,7 @@
       ],
       "posted_at": "2026-12-08T02:27:02",
       "first_seen_at": "2026-12-08T19:29:13.371444",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1195709,
@@ -3974,7 +3920,7 @@
       "skills": [],
       "posted_at": "2026-12-07T08:21:19",
       "first_seen_at": "2026-12-07T20:52:59.634878",
-      "last_seen_at": "2026-12-29T20:01:33.906815"
+      "last_seen_at": "2026-12-30T19:55:38.440245"
     },
     {
       "id": 1195382,
@@ -4025,7 +3971,7 @@
       "skills": [],
       "posted_at": "2026-12-07T05:38:54",
       "first_seen_at": "2026-12-07T20:15:54.927078",
-      "last_seen_at": "2026-12-29T19:20:45.861003"
+      "last_seen_at": "2026-12-30T19:21:02.234177"
     },
     {
       "id": 1194264,
@@ -4127,7 +4073,7 @@
       ],
       "posted_at": "2026-12-04T10:21:48",
       "first_seen_at": "2026-12-04T20:45:58.042711",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1210988,
@@ -4329,7 +4275,7 @@
       ],
       "posted_at": "2026-12-03T18:30:21",
       "first_seen_at": "2026-12-04T20:43:16.712301",
-      "last_seen_at": "2026-12-29T19:30:52.284969"
+      "last_seen_at": "2026-12-30T20:51:04.335690"
     },
     {
       "id": 1193778,
@@ -4381,7 +4327,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-05T19:01:03.887927",
-      "last_seen_at": "2026-12-29T19:01:20.218809"
+      "last_seen_at": "2026-12-30T19:01:20.219094"
     },
     {
       "id": 1187883,
@@ -4528,7 +4474,7 @@
       "skills": [],
       "posted_at": "2026-12-02T03:01:56",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1184797,
@@ -4582,222 +4528,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:59:28",
       "first_seen_at": "2026-12-03T16:14:46.455556",
-      "last_seen_at": "2026-12-29T19:23:08.609378"
-    },
-    {
-      "id": 1188009,
-      "title": "Finance Trainee 财务实习生",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/c0e20777-ed64-422d-af32-596827391674",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "none",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 2600,
-      "skills": [
-        "一般会计知识",
-        "基本电脑操作技巧",
-        "流利普通话，良好的阅读写作能力",
-        "基础英语知识",
-        "会计证"
-      ],
-      "posted_at": "2026-12-01T09:13:29",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1188022,
-      "title": "Finance Trainee财务部实习生",
-      "company": "JW Marriott Hotel Hangzhou",
-      "brand": "JW Marriott Hotel Hangzhou",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/3c715d1c-c908-42bf-b8fc-3a8bb78e6b3e",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "结算会计",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T07:39:13",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1186899,
-      "title": "太平人寿广西分公司-北海中支-财务部实习生",
-      "company": "太平人寿广西分公司",
-      "brand": "中国太平",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=8eb55305-5b70-48e9-96de-8e40051e68df",
-      "status": "open",
-      "cities": [
-        "北海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "北海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "年满18周岁，本科及以上学历在校生，毕业于2027年6月1日之后",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T02:32:26",
-      "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-29T20:19:00.835230"
-    },
-    {
-      "id": 1184699,
-      "title": "财务实习生",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7714271336944191749/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "财务分析/财务BP",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "金融学类",
-        "会计学",
-        "财务管理"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，财务、会计、金融等相关专业优先；",
-      "major_requirement": "本科及以上学历在读，财务、会计、金融等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "管理会计基本知识",
-        "Excel",
-        "PowerPoint",
-        "AI工具"
-      ],
-      "posted_at": "2026-12-01T01:53:24.058000",
-      "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:19:10.460335"
     }
   ]
 }
